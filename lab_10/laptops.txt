@@ -1,0 +1,10 @@
+ASUS;16;15.6;Intel Core i5;2.5
+Lenovo;8;14.0;AMD Ryzen 5;2.1
+Apple;16;13.3;Apple M2;3.5
+Dell;32;17.3;Intel Core i7;3.8
+HP;8;15.6;Intel Core i3;2.0
+Acer;16;16.0;AMD Ryzen 7;3.2
+MSI;64;17.0;Intel Core i9;4.2
+Samsung;16;13.3;Intel Core i5;2.6
+Huawei;8;14.2;AMD Ryzen 5;2.3
+Gigabyte;32;15.6;Intel Core i7;3.6
